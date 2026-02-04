@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ParentDBoard"
+    android:background="#fff"
+    >
+
+    <View
+        android:id="@+id/view"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:background="@drawable/bg_view"/>
+
+    <TextView
+        android:layout_width="480dp"
+        android:layout_height="148dp"
+        android:layout_marginTop="37dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Parents\n Dashboard"
+        android:textColor="#FB8C00"
+        android:textSize="34dp"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
+    <GridLayout
+        android:id="@+id/gridV"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/view"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="114dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="214dp"
+        android:columnCount="2"
+        android:rowCount="1"
+        android:background="#fff"
+        >
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/notice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_row="0"
+            android:layout_rowWeight="1"
+            android:layout_column="0"
+            android:layout_columnWeight="1"
+            android:layout_margin="15dp"
+            android:clickable="true"
+            android:onClick="opennotices"
+            app:cardCornerRadius="15dp"
+            app:cardElevation="12dp"
+            android:background="#fff"
+            >
+
+            <LinearLayout
+
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="79dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/noticeboard" />
+
+                <TextView
+                    android:layout_width="68dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:text="Notice"
+                    android:textColor="#B71C1C "
+                    android:textSize="20dp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/result"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_row="0"
+            android:layout_rowWeight="1"
+            android:layout_column="1"
+            android:layout_columnWeight="1"
+            android:layout_margin="15dp"
+            android:clickable="true"
+            android:onClick="openresult"
+            app:cardCornerRadius="15dp"
+            app:cardElevation="12dp"
+            android:background="#fff"
+            >
+
+            <LinearLayout
+
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="79dp"
+                    android:layout_height="70dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/result" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:text="Result "
+                    android:textColor="#B71C1C "
+                    android:textSize="19dp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+    </GridLayout>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="637dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Don’t compare your child to others. There is no comparison between the sun and the moon. They shine when it’s their time."
+        android:textColor="#FB8C00"
+        android:textSize="19dp"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
+</RelativeLayout>
